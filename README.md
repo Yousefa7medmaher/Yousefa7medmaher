@@ -55,8 +55,6 @@
 <p align="center">
   <a href="https://github.com/WordPress/presence-api/pull/621"><picture><source media="(max-width: 767px)" srcset="./assets/pr-wp1.svg" width="640"/><img src="./assets/pr-wp1.svg" width="49%" alt="WordPress: Replaced fixed sleeps in the end-to-end tests with readiness waits. Merged."/></picture></a>
   <a href="https://github.com/WordPress/presence-api/pull/660"><picture><source media="(max-width: 767px)" srcset="./assets/pr-wp2.svg" width="640"/><img src="./assets/pr-wp2.svg" width="49%" alt="WordPress: Fixed how a Heartbeat debugger label translates its plurals. Merged."/></picture></a>
-  <a href="https://github.com/podman-desktop/podman-desktop/pull/19571"><picture><source media="(max-width: 767px)" srcset="./assets/pr-podman.svg" width="640"/><img src="./assets/pr-podman.svg" width="49%" alt="Podman Desktop: Adds uptime to provider connections such as machines and clusters. Open."/></picture></a>
-  <a href="https://github.com/podman-desktop/podman-desktop/pull/19592"><picture><source media="(max-width: 767px)" srcset="./assets/pr-podman2.svg" width="640"/><img src="./assets/pr-podman2.svg" width="49%" alt="Podman Desktop: Moves the duration refresh logic into one shared, tested helper. Open."/></picture></a>
 </p>
 
 <p align="center">
