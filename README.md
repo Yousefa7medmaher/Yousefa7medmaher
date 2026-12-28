@@ -1,80 +1,64 @@
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Yousefa7medmaher/Yousefa7medmaher/main/banner.gif" width="100%" alt="Yousef Ahmed Maher"/>
-</div>
+<p align="center">
+  <img src="./assets/header.webp" width="100%" alt="Yousef Ahmed Maher, DevOps engineer. A glitching statue of David on black."/>
+</p>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=3000&pause=900&color=00F0FF&center=true&vCenter=true&width=760&height=50&lines=%3E+Automate+everything.;%3E+Break+nothing.;%3E+Ship+fast.;%3E+I+learn%2C+I+grow%2C+I+adapt%2C+I+never+stop." alt="typing"/>
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/yousef-ahmed-maher-amin-272275279"><img src="./assets/link-linkedin.svg" width="170" alt="LinkedIn"/></a>
+  <a href="https://www.youtube.com/@JooAhmeddev001"><img src="./assets/link-youtube.svg" width="170" alt="YouTube"/></a>
+</p>
 
-<br>
+<h2><img src="./assets/sec-about.svg" height="54" alt="About"/></h2>
 
-<div align="center">
+<p align="center">
+  <img src="./assets/about-me.svg" width="388" alt="Yousef Ahmed Maher. Role: DevOps engineer. Based in: Egypt. Education: Elswedy Polytechnic. Certified: AWS and Oracle Cloud"/>
+  <img src="./assets/about-work.svg" width="388" alt="What I do: Cloud infrastructure as code, services on Kubernetes, and the pipelines that carry a commit to production. Exploring GitOps with Argo CD. Studying AWS Solutions Architect."/>
+</p>
 
-**DevOps Engineer · AWS Certified Cloud Practitioner · Open Source Contributor · Elswedy Polytechnic · Egypt**
+<h2><img src="./assets/sec-skills.svg" height="54" alt="DevOps toolbox"/></h2>
 
-![AWS Certified Cloud Practitioner](https://img.shields.io/badge/AWS%20Certified-Cloud%20Practitioner-FF2E97?style=flat-square&logo=amazonaws&logoColor=white)
-![Open Source](https://img.shields.io/badge/Open%20Source-Contributor-0a0a12?style=flat-square&logo=github&logoColor=00F0FF)
-![Linux](https://img.shields.io/badge/Linux-0a0a12?style=flat-square&logo=linux&logoColor=00F0FF)
-![Docker](https://img.shields.io/badge/Docker-0a0a12?style=flat-square&logo=docker&logoColor=FF2E97)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-0a0a12?style=flat-square&logo=kubernetes&logoColor=00F0FF)
-![NestJS](https://img.shields.io/badge/NestJS-0a0a12?style=flat-square&logo=nestjs&logoColor=FF2E97)
-![Kafka](https://img.shields.io/badge/Kafka-0a0a12?style=flat-square&logo=apachekafka&logoColor=00F0FF)
-![Terraform](https://img.shields.io/badge/Terraform-0a0a12?style=flat-square&logo=terraform&logoColor=FF2E97)
-![AWS](https://img.shields.io/badge/AWS-0a0a12?style=flat-square&logo=amazonaws&logoColor=00F0FF)
+<p align="center">
+  <img src="./assets/skills-cloud.svg" width="388" alt="Cloud and infrastructure: AWS, Terraform, Ansible, Linux"/>
+  <img src="./assets/skills-k8s.svg" width="388" alt="Containers and GitOps: Docker, Kubernetes, Amazon EKS, Argo CD (exploring)"/>
+  <img src="./assets/skills-ci.svg" width="388" alt="CI/CD and automation: Actions, Jenkins, Git, Bash"/>
+  <img src="./assets/skills-obs.svg" width="388" alt="Observability: Prometheus, Grafana, Loki, CloudWatch"/>
+  <img src="./assets/skills-sec.svg" width="388" alt="Networking and security: Nginx, Caddy, Trivy, Gitleaks"/>
+  <img src="./assets/skills-data.svg" width="388" alt="Data and messaging: Kafka, PostgreSQL, Redis, MongoDB"/>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0a12?style=flat-square&logo=linkedin&logoColor=00F0FF)](https://www.linkedin.com/in/yousef-ahmed-maher-amin-272275279)
-[![YouTube](https://img.shields.io/badge/YouTube-0a0a12?style=flat-square&logo=youtube&logoColor=FF2E97)](https://www.youtube.com/@JooAhmeddev001)
+<h2><img src="./assets/sec-architecture.svg" height="54" alt="Microservices architecture"/></h2>
 
-</div>
+<p align="center">
+  <a href="https://github.com/Yousefa7medmaher/microservices-devops-lab"><img src="./assets/arch-pipeline.svg" width="388" alt="How a commit ships: Push to main (each service has its own repository); Lint, test and build (GitHub Actions, multistage Dockerfile); Push to Amazon ECR (image tagged with the commit SHA); Call the shared CD workflow (one deploy workflow for all services); Roll out on Amazon EKS (kubectl apply, then rollout status)"/></a>
+  <a href="https://github.com/Yousefa7medmaher/microservices-devops-lab"><img src="./assets/arch-cluster.svg" width="388" alt="What runs on the cluster: an AWS load balancer in front of auth, product, order and cart services on EKS. Order reads the cart, cart checks product stock, order checks auth, and data lives in a MongoDB StatefulSet on EBS volumes."/></a>
+</p>
 
-<img src="https://raw.githubusercontent.com/Yousefa7medmaher/Yousefa7medmaher/main/divider1.gif" width="100%"/>
+<h2><img src="./assets/sec-certificates.svg" height="54" alt="Certificates"/></h2>
 
-## ▓▒░ About
+<p align="center">
+  <img src="./assets/cert-oci.svg" width="388" alt="Oracle Cloud (OCI) Architect Associate. Issued by: Oracle. Exam code: 1Z0-1072-26. Score: 94%. Passed: December 2026"/>
+  <img src="./assets/cert-aws.svg" width="388" alt="AWS Certified Cloud Practitioner. Issued by: Amazon Web Services. Exam code: CLF-C02. Level: Foundational. Covers: Cloud, security, billing"/>
+  <a href="https://github.com/Yousefa7medmaher/AWS-SAA"><img src="./assets/cert-saa.svg" width="388" alt="AWS Solutions Architect Associate, in progress. Studying for it now by building each topic as a Terraform lab, with a design diagram for most of them."/></a>
+  <a href="https://github.com/Yousefa7medmaher/AWS-SAA"><img src="./assets/cert-labs.svg" width="388" alt="AWS SAA labs: Terraform architectures including highly available VPC, transit gateway, ECS on Fargate, VPC endpoints, EC2 Auto Scaling, S3 replication, Lambda and CloudFront"/></a>
+</p>
 
-```yaml
-name:       Yousef Ahmed Maher
-role:       DevOps Engineer
-certified:  AWS Certified Cloud Practitioner (CLF-C02)
-education:  Elswedy Polytechnic · Egypt
-focus:      [Linux, Containers, CI/CD, AWS, Cloud, IaC, NestJS, Kafka]
-learning:   [Ansible, Advanced Kubernetes]
-open_source: true
-motto:      "Automate everything. Break nothing. Ship fast."
-```
+<h2><img src="./assets/sec-projects.svg" height="54" alt="Projects"/></h2>
 
-<img src="https://raw.githubusercontent.com/Yousefa7medmaher/Yousefa7medmaher/main/divider2.gif" width="100%"/>
+<p align="center">
+  <a href="https://github.com/Bey0ndStack/ersava-cli"><img src="./assets/project-ersava.svg" width="388" alt="Ersava. Takes a GitHub repository to a running app in your own AWS account, with a person approving every change. Private product, public CLI."/></a>
+  <a href="https://github.com/Delivery-Plus0/delivery-plus-infra"><img src="./assets/project-infra.svg" width="388" alt="Delivery Plus infra. Terraform for the AWS side, Ansible for the hosts, and Jenkins to build, test and deploy the platform. Dev environment as code."/></a>
+  <a href="https://github.com/Delivery-Plus0/delivery-plus"><img src="./assets/project-delivery.svg" width="388" alt="Delivery Plus. Food delivery platform: 12 NestJS services behind one gateway, joined by Kafka, with four client apps. In active development."/></a>
+  <a href="https://github.com/Yousefa7medmaher/reusable-workflows"><img src="./assets/project-workflows.svg" width="388" alt="Reusable workflows. One set of GitHub Actions workflows shared by my repositories, so one fix reaches every project. In use."/></a>
+</p>
 
-## ▓▒░ Certifications
+<h2><img src="./assets/sec-opensource.svg" height="54" alt="Open source"/></h2>
 
-🏅 **AWS Certified Cloud Practitioner (CLF-C02)**
+<p align="center">
+  <a href="https://github.com/WordPress/presence-api/pull/621"><img src="./assets/pr-wp1.svg" width="388" alt="WordPress: Replaced fixed sleeps in the end-to-end tests with readiness waits. Merged."/></a>
+  <a href="https://github.com/WordPress/presence-api/pull/660"><img src="./assets/pr-wp2.svg" width="388" alt="WordPress: Fixed how a Heartbeat debugger label translates its plurals. Merged."/></a>
+  <a href="https://github.com/podman-desktop/podman-desktop/pull/19571"><img src="./assets/pr-podman.svg" width="388" alt="Podman Desktop: Adds uptime to provider connections such as machines and clusters. Open."/></a>
+  <a href="https://github.com/podman-desktop/podman-desktop/pull/19592"><img src="./assets/pr-podman2.svg" width="388" alt="Podman Desktop: Moves the duration refresh logic into one shared, tested helper. Open."/></a>
+</p>
 
-<img src="https://raw.githubusercontent.com/Yousefa7medmaher/Yousefa7medmaher/main/divider3.gif" width="100%"/>
-
-## ▓▒░ Open Source
-
-🌱 Active open source contributor — collaborating on real-world repos, fixing issues, and improving docs/CI pipelines.
-Check my pinned repositories below for contributions and personal projects.
-
-<img src="https://raw.githubusercontent.com/Yousefa7medmaher/Yousefa7medmaher/main/divider1.gif" width="100%"/>
-
-## ▓▒░ Tech Stack
-
-<div align="center">
-  <a href="#"><img src="https://skillicons.dev/icons?i=linux,bash,python,git,githubactions,docker,kubernetes,nestjs,kafka,aws,terraform,ansible,postgresql,mongodb&theme=dark&perline=7" alt="Tech Stack"/></a>
-</div>
-
-<img src="https://raw.githubusercontent.com/Yousefa7medmaher/Yousefa7medmaher/main/divider2.gif" width="100%"/>
-
-## ▓▒░ GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Yousefa7medmaher&theme=dark&hide_border=false&background=0a0a12&stroke=FF2E97&ring=00F0FF&fire=FF2E97&currStreakNum=00F0FF&currStreakLabel=FF2E97&sideNums=FF2E97&sideLabels=00F0FF&dates=8b949e" alt="streak stats" height="180"/>
-</div>
-
-<br>
-
-<div align="center">
-  <sub><code>automate everything · break nothing · ship fast</code></sub>
-</div>
-
-<img src="https://raw.githubusercontent.com/Yousefa7medmaher/Yousefa7medmaher/main/footer.gif" width="100%"/>
+<p align="center">
+  <img src="./assets/footer.webp" width="100%" alt="Automate everything. Break nothing. Ship fast."/>
+</p>
